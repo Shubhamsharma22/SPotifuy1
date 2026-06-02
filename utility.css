@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-size: 16px;
+font-family: "Flow Circular", system-ui;
+font-weight: 700
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Flow+Circular&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+
+
+.sf{
+    font-size: 14px;
+    font-weight: 500;
+    margin: 20px 0px;
+}
+
+
+
+
+
+
+
+
+.flex{
+    display: flex;
+}
+
+
+.justifycontent{
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+    background-color: black;
+}
+
+
+.logo{
+filter: invert(1);
+}
+
+.hom{
+    filter: invert(1);
+}
